@@ -1,0 +1,6 @@
+{
+  "name": "CloudCine",
+  "description": "Ad-free movie streaming player with Cloud Repository & JSON plugin management, hardware-accelerated Media3 playback, VLC-style gestures, and custom subtitle studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

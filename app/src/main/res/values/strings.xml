@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CloudCine</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_extensions">Extensions</string>
+    <string name="nav_library">Library</string>
+    <string name="action_play_now">Play Now</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_add_repo">Add Repository</string>
+    <string name="action_direct_stream">Stream URL</string>
+    <string name="action_subtitles">Subtitles</string>
+    <string name="action_audio_tracks">Audio &amp; Quality</string>
+    <string name="action_decoder_mode">Hardware Decoder</string>
+    <string name="action_lock_screen">Lock Controls</string>
+    <string name="action_unlock_screen">Unlock</string>
+    <string name="label_ad_free_verified">Zero-Ad Stream Engine</string>
+    <string name="label_hw_accel">HW Acceleration</string>
+    <string name="label_sw_decoder">SW Decoder</string>
+    <string name="empty_watchlist_title">Your Watchlist is Empty</string>
+    <string name="empty_watchlist_desc">Bookmark movies from any enabled Cloud Repository to access them here instantly.</string>
+    <string name="empty_search_title">Explore Cloud Catalogs</string>
+    <string name="empty_search_desc">Search across all active JSON plugins by movie title, genre, or source.</string>
+</resources>
